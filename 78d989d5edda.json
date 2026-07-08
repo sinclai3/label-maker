@@ -1,0 +1,22 @@
+{
+    "timestamp": 1778529342,
+    "trial_id": "testing_files",
+    "primary_elem": "Fe",
+    "alloy": "17-4 PH",
+    "D10": 24.05,
+    "D50": 34.85,
+    "D90": 48.75,
+    "date_received": "2017-02-01",
+    "recycling_steps": 0,
+    "production": "Gas",
+    "vendor": "EOS",
+    "morphology": "spherical",
+    "topic": "mfi-v1.0-blob/CMU/filesystem/local_files_system/data",
+    "file_id": "78d989d5edda",
+    "owner_displ": "D. Sinclair",
+    "owner_list": [
+        "dsinclai",
+        "bwebler",
+        "dcheng2"
+    ]
+}

@@ -1,0 +1,61 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  justify-content: left;
+  align-items: left;
+  min-height: 100vh;
+  background: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  width: 2in;
+  height: 2in;
+  background: #ffffff;
+  border: 1px solid #cccccc;
+  padding: 0.1in;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25in;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.card-title {
+  text-align: center;
+  font-weight: bold;
+  font-size: 16pt;
+  letter-spacing: 0.04em;
+  color: #111111;
+  padding-bottom: 0.06in;
+  padding-top: 0.06in
+}
+
+.property-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.01in;
+  text-align: left;
+}
+
+.property-list li {
+  font-size: 8pt;
+  color: #111111;
+  padding: 0.01in 0.01in;
+  background: #ffffff;
+}
+
+.property-list li .label {
+  font-weight: bold;
+  color: #111111;
+}
+
+.property-list li .value {
+  color: #111111;
+  margin-left: 0.08in;
+}
